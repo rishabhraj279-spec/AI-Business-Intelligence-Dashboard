@@ -21,7 +21,8 @@ def load_data():
 
     candidates = [
         project_dir / "data" / "cleaned_online_retail.csv",
-        project_dir / "data" / "online_retail.csv"
+        project_dir / "data" / "online_retail.csv",
+        project_dir / "online_retail_sample.csv",
     ]
 
     for file in candidates:
