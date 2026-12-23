@@ -112,3 +112,13 @@ To transform raw retail transaction data into actionable business insights using
 ---
 
 ⭐ If you find this project useful, consider starring the repository!
+## 📸 Project Screenshots
+
+### Dashboard Overview
+![Dashboard](Screenshot%202026-12-23%20181905.png)
+
+### Dashboard Analysis
+![Analysis](Screenshot%202026-12-23%20191625.png)
+
+### Business Intelligence
+![Business Insights](Screenshot%202026-12-23%20191651.png)
